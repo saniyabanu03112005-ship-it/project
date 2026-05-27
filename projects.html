@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects Portfolio | Vaishnavi S</title>
+    <meta name="description" content="Showcase of coding projects in Python, C#, Web Development, and Data Structures developed by Vaishnavi S.">
+    <!-- CSS and Fonts -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <a href="index.html" class="logo">Vaishnavi<span></span></a>
+        
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                <li><a href="education.html" class="nav-link">Education</a></li>
+                <li><a href="certification.html" class="nav-link">Certification</a></li>
+            </ul>
+        </nav>
+
+        <button class="hamburger" aria-label="Toggle Navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>My <span class="text-gradient">Projects</span></h2>
+                    <p class="section-subtitle">A collection of academic and personal projects that showcase my capability in various programming languages, database structures, and responsive user experiences.</p>
+                </div>
+
+                <!-- Projects Filter Bar -->
+                <div class="projects-filter-bar">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="python">Python</button>
+                    <button class="filter-btn" data-filter="csharp">C# / .NET</button>
+                    <button class="filter-btn" data-filter="web">Web Dev</button>
+                    <button class="filter-btn" data-filter="ds">Data Structures</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    
+                    <!-- Project 1 (Python) -->
+                    <div class="project-card-wrapper" data-category="python">
+                        <div class="glass-card project-card">
+                            <div>
+                                <div class="project-visual">
+                                    <div class="project-gradient-bg" style="background: linear-gradient(135deg, rgba(56, 189, 248, 0.15) 0%, rgba(59, 130, 246, 0.05) 100%);">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                                        <span class="project-tag">Python</span>
+                                    </div>
+                                </div>
+                                <div class="project-details">
+                                    <h3>Data Analyzer Engine</h3>
+                                    <p>A robust script written in Python for administrative data analysis, CSV extraction, parsing, and bulk automation workflows.</p>
+                                    <div class="project-tech-badges">
+                                        <span class="tech-badge">Python</span>
+                                        <span class="tech-badge">Pandas</span>
+                                        <span class="tech-badge">OpenPyXL</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-footer">
+                                <a href="#" class="btn-inline btn-view-details" data-project="python-auto">
+                                    Read Details <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                                <div class="project-links">
+                                    <a href="#" class="project-link-icon" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="project-link-icon" aria-label="Live Demo"><i class="fa-solid fa-square-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 (C#) -->
+                    <div class="project-card-wrapper" data-category="csharp">
+                        <div class="glass-card project-card">
+                            <div>
+                                <div class="project-visual">
+                                    <div class="project-visual-container">
+                                        <div class="project-gradient-bg" style="background: linear-gradient(135deg, rgba(139, 92, 246, 0.15) 0%, rgba(217, 70, 239, 0.05) 100%);">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+                                            <span class="project-tag">C# / .NET</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="project-details">
+                                    <h3>Database Admin Console</h3>
+                                    <p>A desktop GUI CRUD admin panel styled inside WinForms connected to local databases for seamless data reporting and sorting.</p>
+                                    <div class="project-tech-badges">
+                                        <span class="tech-badge">C#</span>
+                                        <span class="tech-badge">.NET WinForms</span>
+                                        <span class="tech-badge">SQL Server</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-footer">
+                                <a href="#" class="btn-inline btn-view-details" data-project="csharp-db">
+                                    Read Details <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                                <div class="project-links">
+                                    <a href="#" class="project-link-icon" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="project-link-icon" aria-label="Live Demo"><i class="fa-solid fa-square-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 (Web Dev) -->
+                    <div class="project-card-wrapper" data-category="web">
+                        <div class="glass-card project-card">
+                            <div>
+                                <div class="project-visual">
+                                    <div class="project-gradient-bg" style="background: linear-gradient(135deg, rgba(20, 184, 166, 0.15) 0%, rgba(45, 212, 191, 0.05) 100%);">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                                        <span class="project-tag">Web Dev</span>
+                                    </div>
+                                </div>
+                                <div class="project-details">
+                                    <h3>Student Analytics Portal</h3>
+                                    <p>A modern responsive analytics interface built with vanilla HTML/CSS showing dynamic score statistics, filters, and glassmorphism panels.</p>
+                                    <div class="project-tech-badges">
+                                        <span class="tech-badge">HTML5</span>
+                                        <span class="tech-badge">Vanilla CSS</span>
+                                        <span class="tech-badge">JavaScript</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-footer">
+                                <a href="#" class="btn-inline btn-view-details" data-project="web-portal">
+                                    Read Details <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                                <div class="project-links">
+                                    <a href="#" class="project-link-icon" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="project-link-icon" aria-label="Live Demo"><i class="fa-solid fa-square-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 (Data Structures) -->
+                    <div class="project-card-wrapper" data-category="ds">
+                        <div class="glass-card project-card">
+                            <div>
+                                <div class="project-visual">
+                                    <div class="project-gradient-bg" style="background: linear-gradient(135deg, rgba(244, 63, 94, 0.15) 0%, rgba(225, 29, 72, 0.05) 100%);">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                                        <span class="project-tag">Data Structures</span>
+                                    </div>
+                                </div>
+                                <div class="project-details">
+                                    <h3>Tree & Array Visualizer</h3>
+                                    <p>Interactive educational desktop graphical project showing visual algorithmic node insertions, recursion traces, and sorting runs.</p>
+                                    <div class="project-tech-badges">
+                                        <span class="tech-badge">C Language</span>
+                                        <span class="tech-badge">C++</span>
+                                        <span class="tech-badge">Pointers</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-footer">
+                                <a href="#" class="btn-inline btn-view-details" data-project="cpp-ds">
+                                    Read Details <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                                <div class="project-links">
+                                    <a href="#" class="project-link-icon" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="project-link-icon" aria-label="Live Demo"><i class="fa-solid fa-square-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Details Modal Overlay -->
+    <div class="modal-overlay" id="project-modal">
+        <div class="glass-panel modal-content">
+            <button class="modal-close-btn" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+            <span class="modal-header-tag">Python Programming</span>
+            <h2 class="modal-title">Data Analyzer Engine</h2>
+            
+            <div class="modal-body">
+                <p class="modal-desc">
+                    Comprehensive project description goes here. It is updated dynamically by the javascript lookup code when the detail button is triggered.
+                </p>
+                <h4 class="modal-section-title">Key System Features:</h4>
+                <ul class="modal-features" style="list-style-type: square; padding-left: 1.5rem; margin-bottom: 1.5rem; color: var(--text-med); font-size: 0.95rem; line-height: 1.8;">
+                    <li>Automated excel data parsing</li>
+                    <li>Logger integration and system outputs</li>
+                </ul>
+                <h4 class="modal-section-title">Technologies Leveraged:</h4>
+                <div class="modal-tech" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                    <span class="tech-badge">Python</span>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <a href="#" class="btn btn-secondary modal-btn-github" target="_blank"><i class="fa-brands fa-github"></i> Github Repo</a>
+                <a href="#" class="btn btn-primary modal-btn-demo" target="_blank"><i class="fa-solid fa-circle-play"></i> Launch Demo</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">Vaishnavi<span></span></a>
+                    <p>Building high-fidelity applications with clean interfaces, structured data systems, and elegant animations.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-link-group">
+                        <h4>Explore</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Me</a></li>
+                            <li><a href="projects.html">Projects</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-link-group">
+                        <h4>Academics</h4>
+                        <ul>
+                            <li><a href="education.html">Education</a></li>
+                            <li><a href="certification.html">Certifications</a></li>
+                            <li><a href="resume_viewer.html">Resume View</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Vaishnavi S. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="about.html">Privacy Policy</a>
+                    <a href="about.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top-btn" aria-label="Scroll to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Javascript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

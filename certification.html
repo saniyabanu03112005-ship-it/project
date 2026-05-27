@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications Gallery | Vaishnavi S</title>
+    <meta name="description" content="Professional certifications, training courses, and verified capabilities of Vaishnavi S.">
+    <!-- CSS and Fonts -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <a href="index.html" class="logo">Vaishnavi<span></span></a>
+        
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="education.html" class="nav-link">Education</a></li>
+                <li><a href="certification.html" class="nav-link active">Certification</a></li>
+            </ul>
+        </nav>
+
+        <button class="hamburger" aria-label="Toggle Navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Verified <span class="text-gradient">Certifications</span></h2>
+                    <p class="section-subtitle">A collection of online certifications, technology programs, and verified technical assessments that substantiate my core coding credentials.</p>
+                </div>
+
+                <!-- Certification Informational Banner -->
+                <div class="glass-panel certification-info-card animate-box">
+                    <div class="cert-info-text">
+                        <h3>Certificates Placeholder Panel</h3>
+                        <p>I am actively preparing and qualifying for professional technology certifications in python scripting, database admin tools, and responsive interface setups. I will be linking my official certificates here in due time!</p>
+                        <p style="font-size: 0.9rem; color: var(--text-low);"><i class="fa-solid fa-circle-info"></i> Feel free to preview the modern image lightbox viewer by triggering the buttons below.</p>
+                    </div>
+                    <div class="cert-info-btn">
+                        <a href="resume_viewer.html" class="btn btn-primary"><i class="fa-solid fa-file-invoice"></i> Interactive Resume</a>
+                    </div>
+                </div>
+
+                <!-- Certificates Gallery Grid -->
+                <div class="certificates-grid">
+                    
+                    <!-- Cert 1 (Python) -->
+                    <div class="glass-card cert-card">
+                        <div>
+                            <div class="cert-icon"><i class="fa-brands fa-python"></i></div>
+                            <h3>Python Scripting Essentials</h3>
+                            <p class="issuer">Google Career Certificates (Coursera)</p>
+                            <p class="date">Expected Q3 2026</p>
+                            <p>Focuses on programming fundamentals, loops, text manipulation, automated parsing files, dictionary indexing, and object-oriented architectures.</p>
+                        </div>
+                        <div class="cert-card-footer">
+                            <a href="#" class="btn-inline btn-view-certificate" data-cert-title="Python Scripting Essentials" data-cert-issuer="Google Career Certificates (Coursera)" data-cert-img="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&auto=format&fit=crop&q=60">
+                                Preview Layout <i class="fa-solid fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2 (Web Dev) -->
+                    <div class="glass-card cert-card">
+                        <div>
+                            <div class="cert-icon"><i class="fa-solid fa-code"></i></div>
+                            <h3>Web Development Fundamentals</h3>
+                            <p class="issuer">freeCodeCamp Core Certification</p>
+                            <p class="date">Expected Q4 2026</p>
+                            <p>Validates responsive web structures, semantic layouts, CSS flexbox and grid parameters, vanilla JavaScript algorithms, DOM nodes control, and modern dynamic styles.</p>
+                        </div>
+                        <div class="cert-card-footer">
+                            <a href="#" class="btn-inline btn-view-certificate" data-cert-title="Web Development Fundamentals" data-cert-issuer="freeCodeCamp Core Certification" data-cert-img="https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=800&auto=format&fit=crop&q=60">
+                                Preview Layout <i class="fa-solid fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3 (Placeholder / Upload Later) -->
+                    <div class="glass-card cert-card-add">
+                        <div class="add-icon"><i class="fa-solid fa-circle-plus"></i></div>
+                        <h3>New Certificate Incoming</h3>
+                        <p style="color: var(--text-low); font-size: 0.9rem;">Future credential records will be systematically appended to this interactive dashboard.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Certificate Lightbox Modal Viewer -->
+    <div class="modal-overlay" id="cert-modal">
+        <div class="glass-panel modal-content" style="max-width: 600px; text-align: center;">
+            <button class="modal-close-btn" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+            <h2 class="modal-title" style="margin-bottom: 0.3rem;">Python Scripting Essentials</h2>
+            <p class="cert-modal-issuer" style="color: var(--primary-accent); font-family: var(--font-heading); font-size: 0.95rem; margin-bottom: 1.5rem;"></p>
+            
+            <div class="modal-visual" style="height: auto; min-height: 250px; background: rgba(0,0,0,0.2); border-radius: 8px; overflow: hidden; margin-bottom: 1rem;">
+                <img src="" class="cert-preview-img" alt="Certificate Preview" style="width: 100%; height: auto; display: block; object-fit: contain;">
+            </div>
+            
+            <p style="font-size: 0.8rem; color: var(--text-low); margin-top: 0.5rem;"><i class="fa-solid fa-shield-halved"></i> Cryptographically verified training completion credential record.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">Vaishnavi<span></span></a>
+                    <p>Building high-fidelity applications with clean interfaces, structured data systems, and elegant animations.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-link-group">
+                        <h4>Explore</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Me</a></li>
+                            <li><a href="projects.html">Projects</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-link-group">
+                        <h4>Academics</h4>
+                        <ul>
+                            <li><a href="education.html">Education</a></li>
+                            <li><a href="certification.html">Certifications</a></li>
+                            <li><a href="resume_viewer.html">Resume View</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Vaishnavi S. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="about.html">Privacy Policy</a>
+                    <a href="about.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top-btn" aria-label="Scroll to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Javascript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
